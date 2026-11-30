@@ -43,5 +43,15 @@ done
 #    and PLAYWRIGHT_BROWSERS_PATH already points there. Only check that it is present.
 [ -x /opt/pw-browsers/chromium ] || log "WARN: pre-installed Chromium not found in /opt/pw-browsers"
 
+# 5) React Bits Pro MCP server (user scope). No key here: the environment's network secret
+#    for mcp.reactbits.dev is injected by the proxy as the Authorization header.
+if command -v claude >/dev/null 2>&1; then
+  claude mcp get react-bits-pro >/dev/null 2>&1 ||
+    claude mcp add --transport http --scope user react-bits-pro https://mcp.reactbits.dev/mcp >/dev/null 2>&1 ||
+    log "WARN: react-bits-pro MCP server not added"
+else
+  log "WARN: claude not on PATH, react-bits-pro MCP server not added"
+fi
+
 # Intentionally absent: rclone and any Google credentials — Drive is accessed only from GitHub Actions.
 exit 0

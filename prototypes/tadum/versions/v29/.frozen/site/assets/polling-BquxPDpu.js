@@ -1,0 +1,1 @@
+import{u as r}from"./load-error-2T7oywGZ.js";import{c as t}from"./timings-C5rc0HD8.js";function o(e){return r({...e,refetchInterval:t,refetchIntervalInBackground:!1,refetchOnWindowFocus:!0})}export{o as u};

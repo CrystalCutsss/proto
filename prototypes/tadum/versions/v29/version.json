@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../../packages/registry/schemas/version.schema.json",
+  "version": "v29",
+  "title": "новый фон карточки лимита",
+  "date": "2026-12-01",
+  "author": "Claude",
+  "status": "frozen",
+  "changelog": [
+    "Карточка лимита на главной — статичный градиент из прототипа Кирилла «tadum-fluted-background»: тёмный верх, кобальт слева внизу, светлое пятно льда справа внизу, белое свечение снизу. Анимированных стеклянных пластин больше нет.",
+    "Текст карточки (доступная сумма, «Одобрено», «Использовано N%», суммы, кнопка «Новая покупка») — как в v28; контраст белого текста на градиенте проверен на 360–1440 px, ar и en.",
+    "Фон больше не требует WebGL и выглядит одинаково на всех устройствах; весь JS приложения меньше примерно на 127 КБ."
+  ],
+  "routing": "history",
+  "routes": ["/login", "/c/home", "/c/documents", "/c/help", "/s/home", "/s/documents", "/s/help"],
+  "axes": [
+    {
+      "id": "persona",
+      "title": "Сценарии и роли",
+      "items": [
+        {
+          "id": "login",
+          "title": "Вход по номеру",
+          "group": "Клиент"
+        },
+        {
+          "id": "login-business-name",
+          "title": "Вход: номер и Business name",
+          "group": "Клиент"
+        },
+        {
+          "id": "login-new-client",
+          "title": "Вход: новый клиент",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-new",
+          "title": "Новая заявка",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-rejected",
+          "title": "Нужен новый файл",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-more-docs",
+          "title": "Дозапрос документов",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-offer-pending",
+          "title": "Решение, условия",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-approved-unsigned",
+          "title": "Подписание",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-signing-partial",
+          "title": "Подписание, частично",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-limit-cancelled",
+          "title": "Лимит отменён",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-active",
+          "title": "Home: лимит активен",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-on-schedule",
+          "title": "Home: платит по графику",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-repaying",
+          "title": "Home: просрочка",
+          "group": "Клиент"
+        },
+        {
+          "id": "login-new-supplier",
+          "title": "Вход: новый поставщик",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-new",
+          "title": "Подача документов",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-review",
+          "title": "Документы на проверке",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-contract",
+          "title": "Остался договор",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-partner",
+          "title": "Партнёр, реферальная ссылка",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-declined",
+          "title": "Заявка отклонена",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-lost",
+          "title": "Работа приостановлена",
+          "group": "Поставщик"
+        }
+      ]
+    }
+  ]
+}

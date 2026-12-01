@@ -191,12 +191,13 @@ describe('buildRegistry', () => {
     const items = (n, group) =>
       Array.from({ length: n }, (_, i) => ({ id: `${group ?? 'x'}-${i}`, title: 'T', group }));
     expect(axisGroupIssues([...items(10, 'client'), ...items(7, 'supplier')])).toEqual([]);
-    expect(axisGroupIssues(items(12))).toEqual([]);
-    expect(axisGroupIssues(items(13))).toEqual(['an axis without groups has at most 12 items']);
+    expect(axisGroupIssues(items(20))).toEqual([]);
+    expect(axisGroupIssues(items(21))).toEqual(['an axis without groups has at most 20 items']);
     expect(axisGroupIssues([...items(2, 'a'), ...items(1)])).toEqual([
       'either every item of an axis names a group or none does',
     ]);
-    expect(axisGroupIssues(items(13, 'a'))).toEqual(['group "a" has more than 12 items']);
+    expect(axisGroupIssues(items(20, 'a'))).toEqual([]);
+    expect(axisGroupIssues(items(21, 'a'))).toEqual(['group "a" has more than 20 items']);
     expect(axisGroupIssues(['a', 'b', 'c', 'd', 'e'].flatMap((g) => items(1, g)))).toEqual([
       'an axis has at most 4 groups',
     ]);

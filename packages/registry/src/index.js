@@ -43,8 +43,9 @@ export const DEFAULT_SCENARIO = { id: 'main', title: 'Основной' };
 /** Numeric part of "vN". @param {string} v */
 export const versionNumber = (v) => Number(v.slice(1));
 
-/** Axis items per menu tab (ADR-0029): an ungrouped axis has at most 12 items, a grouped one at most 4 groups of 12. */
-const AXIS_ITEMS_MAX = 12;
+/** Axis items per menu tab (ADR-0029): an ungrouped axis has at most 20 items, a grouped one at most 4 groups of 20
+ *  (raised from 12 on 2026-12-01: the Tadum client tab outgrew 12; the menu list scrolls). */
+const AXIS_ITEMS_MAX = 20;
 const AXIS_GROUPS_MAX = 4;
 
 /**

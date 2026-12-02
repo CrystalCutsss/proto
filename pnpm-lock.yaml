@@ -578,6 +578,12 @@ importers:
         specifier: workspace:*
         version: link:../../../../packages/build-kit
 
+  prototypes/tadum/versions/v32:
+    devDependencies:
+      '@proto/build-kit':
+        specifier: workspace:*
+        version: link:../../../../packages/build-kit
+
   prototypes/tadum/versions/v4:
     devDependencies:
       '@proto/build-kit':

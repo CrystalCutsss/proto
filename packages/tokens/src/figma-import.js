@@ -10,7 +10,8 @@
 
 /** Collection settings. Unknown collections use their first mode. */
 export const COLLECTIONS = {
-  Theme: { default: 'Day', variants: { night: 'Night' }, attribute: 'data-ds-theme' },
+  // Day is also emitted as its own scope, so part of a night page (a sheet, a menu) can switch back to day.
+  Theme: { default: 'Day', variants: { night: 'Night', day: 'Day' }, attribute: 'data-ds-theme' },
   Platform: {
     default: 'Desktop',
     variants: { ios: 'iOS', android: 'Android' },

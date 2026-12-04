@@ -21,6 +21,8 @@ export function createVariants(handlers: MenuHandlers) {
 
   const dialog = document.createElement('dialog');
   dialog.className = 'proto-variants';
+  // The sheet is always light, on the viewer's night stage and in a dark prototype alike.
+  dialog.dataset.dsTheme = 'day';
   dialog.setAttribute('aria-labelledby', id);
   const header = document.createElement('div');
   header.className = 'proto-variants-header';

@@ -160,7 +160,7 @@
   transform: scale(0.94);
 }
 
-/* Variants sheet: a modal dialog docked to the bottom of the screen. */
+/* Variants sheet: a modal dialog docked to the bottom of the screen, white (day theme, set in variants.ts). */
 .proto-variants {
   box-sizing: border-box;
   width: 100%;

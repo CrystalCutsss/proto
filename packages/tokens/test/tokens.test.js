@@ -91,6 +91,7 @@ describe('figma-import', () => {
     expect(variants.map((x) => [x.id, x.selector])).toEqual([
       ['default', ':root'],
       ['theme-night', '[data-ds-theme="night"]'],
+      ['theme-day', '[data-ds-theme="day"]'],
     ]);
     expect(variants[1]?.tree.Background['Accent 1'].$value).toEqual({
       colorSpace: 'srgb',
@@ -145,6 +146,9 @@ describe('@proto/tokens build (TUI export)', () => {
     expect(css).toMatch(/--ds-background-base: var\(--ds-color-background-base-day-value\);/);
     expect(css).toMatch(
       /\[data-ds-theme="night"\] \{[^}]*--ds-background-base: var\(--ds-color-background-base-night-value\);/,
+    );
+    expect(css).toMatch(
+      /\[data-ds-theme="day"\] \{[^}]*--ds-background-base: var\(--ds-color-background-base-day-value\);/,
     );
     expect(css).toMatch(/\[data-ds-platform="ios"\] \{/);
     expect(css).toMatch(/--ds-animation-duration-fast: 150ms;/);

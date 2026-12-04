@@ -239,6 +239,8 @@ test('on a phone a version with menu axes gets a floating variants button and sh
   await fab.click();
   const sheet = page.getByRole('dialog', { name: 'Варианты' });
   await expect(sheet).toBeVisible();
+  // The sheet is light (day theme) on the viewer's night page.
+  await expect(sheet).toHaveCSS('background-color', 'rgb(255, 255, 255)');
   await expect(sheet.locator('.proto-menu-caption')).toHaveText(['Сценарий', 'Залог', 'Документы', 'Версия']);
   await sheet.getByRole('radiogroup', { name: 'Сценарий' }).getByRole('radio', { name: 'ОК' }).click();
   await expect(page).toHaveURL(/\?v=v2&product=ok&pledge=auto&docs=one$/);

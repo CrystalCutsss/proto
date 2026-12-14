@@ -1,0 +1,1 @@
+import{O as o,o as n,m as c,b as i,p as l}from"./schemas-BnSFc-pu.js";const f="",p=[],h={terms:f,materials:p},O="",S=[],d={terms:O,materials:S},t=n({terms:c,materials:i(l)});function u(){const e=t.parse(h),a=t.parse(d),s=[...e.materials,...a.materials.filter(r=>!e.materials.some(m=>m.id===r.id))];return o.parse({terms:{ar:e.terms,en:a.terms},materials:s})}export{u as l};

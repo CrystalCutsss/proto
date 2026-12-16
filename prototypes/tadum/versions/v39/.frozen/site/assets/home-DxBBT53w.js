@@ -1,0 +1,1 @@
+import{n as s,j as t}from"./index-Dvi2M62Z.js";function n(){const{t:o}=s();return t.jsxs("section",{className:"flex flex-col gap-1.5 text-start",children:[t.jsx("h1",{className:"text-2xl font-semibold",children:o("stub.coming_soon.title")}),t.jsx("p",{className:"text-base text-muted-foreground",children:o("stub.coming_soon.body")})]})}const a=n;export{a as component};

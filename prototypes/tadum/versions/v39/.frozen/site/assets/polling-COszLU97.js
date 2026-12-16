@@ -1,0 +1,1 @@
+import{u as r}from"./load-error-CAsXH-TA.js";import{S as t}from"./timings-DFsaypZM.js";function o(e){return r({...e,refetchInterval:t,refetchIntervalInBackground:!1,refetchOnWindowFocus:!0})}export{o as u};

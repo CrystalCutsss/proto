@@ -1,0 +1,1 @@
+import{j as r}from"./index-BkkWRNOl.js";import{C as o}from"./cabinet-layout-nJq7Dfs2.js";import"./skeleton-dZavDOPT.js";import"./ltr-BMHRbi2F.js";import"./icon-CqqLnUR3.js";import"./sheet-B2Vp2rmP.js";import"./support-bar-CXz3k9A0.js";import"./theme-toggle-CmQHUeRx.js";import"./popover-BB4HIAy-.js";const C=()=>r.jsx(o,{family:"supplier"});export{C as errorComponent};

@@ -1,0 +1,273 @@
+{
+  "$schema": "../../../../packages/registry/schemas/version.schema.json",
+  "version": "v41",
+  "title": "Первый номер телефона в профиле доступен только для чтения",
+  "date": "2026-12-17",
+  "author": "Claude",
+  "status": "frozen",
+  "changelog": [
+    "В профиле клиента и поставщика первый номер телефона теперь заблокирован, как и название компании. У обоих полей есть значок замка. Клавиша Tab пропускает их.",
+    "Дополнительные номера можно добавлять, редактировать и удалять. После удаления второго номера фокус переходит на кнопку Add phone number.",
+    "При сохранении форма проверяет только дополнительные номера и email."
+  ],
+  "routing": "history",
+  "routes": ["/login", "/c/home", "/c/documents", "/c/help", "/s/home", "/s/documents", "/s/help"],
+  "axes": [
+    {
+      "id": "persona",
+      "title": "Сценарии и роли",
+      "items": [
+        {
+          "id": "login",
+          "title": "Вход по номеру",
+          "group": "Клиент"
+        },
+        {
+          "id": "login-business-name",
+          "title": "Вход: номер и Business name",
+          "group": "Клиент"
+        },
+        {
+          "id": "login-new-client",
+          "title": "Вход: новый клиент",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-new",
+          "title": "Новая заявка",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-rejected",
+          "title": "Нужен новый файл",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-more-docs",
+          "title": "Дозапрос документов",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-offer-pending",
+          "title": "Решение, условия",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-approved-unsigned",
+          "title": "Подписание",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-signing-partial",
+          "title": "Подписание, частично",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-limit-cancelled",
+          "title": "Лимит отменён",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-active",
+          "title": "Home: лимит активен",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-on-schedule",
+          "title": "Home: платит по графику",
+          "group": "Клиент"
+        },
+        {
+          "id": "client-repaying",
+          "title": "Home: просрочка",
+          "group": "Клиент"
+        },
+        {
+          "id": "login-new-supplier",
+          "title": "Вход: новый поставщик",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-new",
+          "title": "Подача документов",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-review",
+          "title": "Документы на проверке",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-contract",
+          "title": "Остался договор",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-partner",
+          "title": "Партнёр, реферальная ссылка",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-declined",
+          "title": "Заявка отклонена",
+          "group": "Поставщик"
+        },
+        {
+          "id": "supplier-lost",
+          "title": "Работа приостановлена",
+          "group": "Поставщик"
+        },
+        {
+          "id": "purchase-empty",
+          "title": "Покупок ещё нет",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-new",
+          "title": "Новая покупка",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-quotation",
+          "title": "Квотация на проверке",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-waiting-order",
+          "title": "Ожидается заказ клиента",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-order-details",
+          "title": "Детали сделки в ожидании заказа",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-preparing-delivery",
+          "title": "Подготовка к отгрузке",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-delivery",
+          "title": "Доставка",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-preparing-invoice",
+          "title": "Подготовка налогового инвойса",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-completed",
+          "title": "Завершённая сделка",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-archive",
+          "title": "Архив сделок",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-inactive",
+          "title": "Детали неактивной сделки",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-many",
+          "title": "Много сделок",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-limit-full",
+          "title": "Лимит использован полностью",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-loading",
+          "title": "Сделки загружаются",
+          "group": "Сделки"
+        },
+        {
+          "id": "purchase-error",
+          "title": "Ошибка загрузки сделок",
+          "group": "Сделки"
+        },
+        {
+          "id": "payment-empty",
+          "title": "Платежей ещё нет",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-on-schedule",
+          "title": "Платежи по графику",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-home-overdue",
+          "title": "Главная с просрочкой",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-all-paid",
+          "title": "Все платежи погашены",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-history",
+          "title": "Все платежи",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-upcoming",
+          "title": "Предстоящий платёж",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-overdue",
+          "title": "Просроченный платёж",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-paid",
+          "title": "Оплаченный платёж",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-linked-purchase",
+          "title": "Сделка из платежа",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-blocked-overdue",
+          "title": "Блокировка с просрочкой",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-blocked",
+          "title": "Блокировка без просрочки",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-loading",
+          "title": "Платежи загружаются",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-error",
+          "title": "Ошибка загрузки платежей",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-both-loading",
+          "title": "Оба блока загружаются",
+          "group": "Платежи"
+        },
+        {
+          "id": "payment-both-error",
+          "title": "Ошибка обоих блоков",
+          "group": "Платежи"
+        }
+      ]
+    }
+  ]
+}

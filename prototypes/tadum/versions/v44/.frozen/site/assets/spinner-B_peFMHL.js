@@ -1,0 +1,1 @@
+import{j as a,q as e}from"./index-Buoz9agK.js";import{I as r,o}from"./icon-BD2E0iQM.js";function m({className:s,"aria-label":n,...i}){return a.jsx("span",{role:"status","aria-label":n,"data-slot":"spinner",className:"inline-flex shrink-0",children:a.jsx(r,{icon:o,className:e("size-4 animate-spin",s),...i})})}export{m as S};
